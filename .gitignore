@@ -1,11 +1,20 @@
 # See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+# Node dependencies
 node_modules/
+
+# Next.js build
 .next/
-out/
-*.log
-node_modules/
-.next/
+
+# Static exports
 dist/
+out/
+
+# Logs
+*.log
+
+# Large files
+*.zip
+*.MOV
 
 # dependencies
 /node_modules
